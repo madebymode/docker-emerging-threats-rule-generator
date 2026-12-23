@@ -1,6 +1,6 @@
 module nginx_blacklist
 
-go 1.27.5
+go 1.27
 
 require github.com/moby/moby/client v0.6.4
 
